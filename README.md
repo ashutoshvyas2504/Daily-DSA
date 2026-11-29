@@ -219,6 +219,7 @@
 | [1446-consecutive-characters](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/1446-consecutive-characters) |
 | [1796-second-largest-digit-in-a-string](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/1796-second-largest-digit-in-a-string) |
 | [1897-redistribute-characters-to-make-all-strings-equal](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/1897-redistribute-characters-to-make-all-strings-equal) |
+| [2124-check-if-all-as-appears-before-all-bs](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3499-maximize-active-section-with-trade-i](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/3499-maximize-active-section-with-trade-i) |
 ## Greedy
