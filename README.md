@@ -257,6 +257,7 @@
 | [2413-smallest-even-multiple](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/2413-smallest-even-multiple) |
 | [2816-double-a-number-represented-as-a-linked-list](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/2816-double-a-number-represented-as-a-linked-list) |
 | [3099-harshad-number](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/3099-harshad-number) |
+| [3360-stone-removal-game](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/3360-stone-removal-game) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
 | [3754-concatenate-non-zero-digits-and-multiply-by-sum-i](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/3754-concatenate-non-zero-digits-and-multiply-by-sum-i) |
@@ -331,6 +332,7 @@
 | [0735-asteroid-collision](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/0735-asteroid-collision) |
 | [0867-transpose-matrix](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/0867-transpose-matrix) |
 | [2181-merge-nodes-in-between-zeros](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/2181-merge-nodes-in-between-zeros) |
+| [3360-stone-removal-game](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/3360-stone-removal-game) |
 ## Linked List
 |  |
 | ------- |
