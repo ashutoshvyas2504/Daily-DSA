@@ -247,6 +247,7 @@
 | [0202-happy-number](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/0202-happy-number) |
 | [0204-count-primes](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/0204-count-primes) |
 | [0258-add-digits](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/0258-add-digits) |
+| [0263-ugly-number](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/0268-missing-number) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0509-fibonacci-number](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/0509-fibonacci-number) |
