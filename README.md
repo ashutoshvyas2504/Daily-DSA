@@ -224,6 +224,7 @@
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3499-maximize-active-section-with-trade-i](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/3499-maximize-active-section-with-trade-i) |
+| [3894-traffic-signal-color](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/3894-traffic-signal-color) |
 ## Greedy
 |  |
 | ------- |
@@ -266,6 +267,7 @@
 | [3754-concatenate-non-zero-digits-and-multiply-by-sum-i](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/3754-concatenate-non-zero-digits-and-multiply-by-sum-i) |
 | [3870-count-commas-in-range](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/3870-count-commas-in-range) |
 | [3875-construct-uniform-parity-array-i](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/3875-construct-uniform-parity-array-i) |
+| [3894-traffic-signal-color](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/3894-traffic-signal-color) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -336,6 +338,7 @@
 | [0867-transpose-matrix](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/0867-transpose-matrix) |
 | [2181-merge-nodes-in-between-zeros](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/2181-merge-nodes-in-between-zeros) |
 | [3360-stone-removal-game](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/3360-stone-removal-game) |
+| [3894-traffic-signal-color](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/3894-traffic-signal-color) |
 ## Linked List
 |  |
 | ------- |
