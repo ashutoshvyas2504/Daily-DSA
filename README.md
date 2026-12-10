@@ -7,6 +7,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/0001-two-sum) |
+| [0011-container-with-most-water](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/0011-container-with-most-water) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/0027-remove-element) |
 | [0033-search-in-rotated-sorted-array](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/0033-search-in-rotated-sorted-array) |
@@ -112,6 +113,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/0011-container-with-most-water) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/0027-remove-element) |
@@ -228,6 +230,7 @@
 ## Greedy
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/0011-container-with-most-water) |
 | [0179-largest-number](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/0179-largest-number) |
 | [0316-remove-duplicate-letters](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/0316-remove-duplicate-letters) |
 | [0402-remove-k-digits](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/0402-remove-k-digits) |
