@@ -1,5 +1,6 @@
 class Solution {
     public String replaceDigits(String s) {
+        // BRUTEFORCE 
         String ans = "";
 
         for (int i = 0; i < s.length(); i++) {
