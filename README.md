@@ -29,6 +29,7 @@
 | [0150-evaluate-reverse-polish-notation](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/0162-find-peak-element) |
+| [0169-majority-element](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/0169-majority-element) |
 | [0179-largest-number](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/0179-largest-number) |
 | [0189-rotate-array](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/0198-house-robber) |
@@ -74,6 +75,7 @@
 | [0141-linked-list-cycle](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/0160-intersection-of-two-linked-lists) |
+| [0169-majority-element](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/0202-happy-number) |
 | [0217-contains-duplicate](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/0219-contains-duplicate-ii) |
@@ -89,6 +91,7 @@
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/0169-majority-element) |
 | [0387-first-unique-character-in-a-string](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/0387-first-unique-character-in-a-string) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/1394-find-lucky-integer-in-an-array) |
 | [1897-redistribute-characters-to-make-all-strings-equal](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/1897-redistribute-characters-to-make-all-strings-equal) |
@@ -146,6 +149,7 @@
 | [0015-3sum](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/0015-3sum) |
 | [0075-sort-colors](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/0088-merge-sorted-array) |
+| [0169-majority-element](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/0169-majority-element) |
 | [0179-largest-number](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/0179-largest-number) |
 | [0215-kth-largest-element-in-an-array](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/0217-contains-duplicate) |
@@ -164,6 +168,7 @@
 | [0053-maximum-subarray](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/0053-maximum-subarray) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
+| [0169-majority-element](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/0215-kth-largest-element-in-an-array) |
 ## Dynamic Programming
 |  |
@@ -562,4 +567,8 @@
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
