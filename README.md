@@ -57,6 +57,7 @@
 | [1394-find-lucky-integer-in-an-array](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/1394-find-lucky-integer-in-an-array) |
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
 | [1572-matrix-diagonal-sum](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/1572-matrix-diagonal-sum) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2029-stone-game-ix](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/2029-stone-game-ix) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
@@ -141,6 +142,7 @@
 | [0881-boats-to-save-people](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/0881-boats-to-save-people) |
 | [0905-sort-array-by-parity](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/0922-sort-array-by-parity-ii) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [3983-subsequence-after-one-replacement](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/3983-subsequence-after-one-replacement) |
 ## Sorting
@@ -233,6 +235,7 @@
 | [1796-second-largest-digit-in-a-string](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/1796-second-largest-digit-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/1844-replace-all-digits-with-characters) |
 | [1897-redistribute-characters-to-make-all-strings-equal](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/1897-redistribute-characters-to-make-all-strings-equal) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3499-maximize-active-section-with-trade-i](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/3499-maximize-active-section-with-trade-i) |
