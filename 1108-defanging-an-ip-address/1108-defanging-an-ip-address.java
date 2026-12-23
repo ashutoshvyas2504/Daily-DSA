@@ -1,6 +1,6 @@
 // class Solution {
 //     public String defangIPaddr(String address) {
-
+// using Forloop
 // String ans = "";
 // for (int i = 0; i < address.length(); i++) {
 //   char ch= address.charAt(i);
@@ -17,7 +17,7 @@
 
 // class Solution {
 //     public String defangIPaddr(String address) {
-
+//Using StringBuilder optimal approach
 //         StringBuilder sb = new StringBuilder ();
 
 //         for (int i = 0; i < address.length(); i++) {
@@ -36,6 +36,7 @@
 // }
 
 class Solution {
+    // Using replace();
     public String defangIPaddr(String address) {
         return address.replace(".", "[.]");
     }
