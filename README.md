@@ -279,6 +279,7 @@
 | [0319-bulb-switcher](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0509-fibonacci-number](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/0509-fibonacci-number) |
+| [0672-bulb-switcher-ii](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/0672-bulb-switcher-ii) |
 | [0836-rectangle-overlap](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/0877-stone-game) |
 | [1137-n-th-tribonacci-number](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/1137-n-th-tribonacci-number) |
@@ -325,6 +326,7 @@
 | [0222-count-complete-tree-nodes](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/0222-count-complete-tree-nodes) |
 | [0268-missing-number](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/0287-find-the-duplicate-number) |
+| [0672-bulb-switcher-ii](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/0672-bulb-switcher-ii) |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
 ## Prefix Sum
 |  |
@@ -468,6 +470,7 @@
 | [0257-binary-tree-paths](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/0257-binary-tree-paths) |
 | [0543-diameter-of-binary-tree](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/0543-diameter-of-binary-tree) |
 | [0617-merge-two-binary-trees](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/0617-merge-two-binary-trees) |
+| [0672-bulb-switcher-ii](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/0672-bulb-switcher-ii) |
 | [0965-univalued-binary-tree](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/0965-univalued-binary-tree) |
 ## Breadth-First Search
 |  |
@@ -478,6 +481,7 @@
 | [0199-binary-tree-right-side-view](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/0199-binary-tree-right-side-view) |
 | [0226-invert-binary-tree](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/0226-invert-binary-tree) |
 | [0617-merge-two-binary-trees](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/0617-merge-two-binary-trees) |
+| [0672-bulb-switcher-ii](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/0672-bulb-switcher-ii) |
 | [0965-univalued-binary-tree](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/0965-univalued-binary-tree) |
 ## Binary Tree
 |  |
