@@ -55,6 +55,7 @@
 | [1019-next-greater-node-in-linked-list](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/1019-next-greater-node-in-linked-list) |
 | [1046-last-stone-weight](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/1046-last-stone-weight) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/1394-find-lucky-integer-in-an-array) |
+| [1480-running-sum-of-1d-array](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/1480-running-sum-of-1d-array) |
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
 | [1572-matrix-diagonal-sum](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/1572-matrix-diagonal-sum) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/1961-check-if-string-is-a-prefix-of-array) |
@@ -332,6 +333,7 @@
 |  |
 | ------- |
 | [0724-find-pivot-index](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/0724-find-pivot-index) |
+| [1480-running-sum-of-1d-array](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/1480-running-sum-of-1d-array) |
 ## Enumeration
 |  |
 | ------- |
