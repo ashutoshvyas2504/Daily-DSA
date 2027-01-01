@@ -116,6 +116,7 @@
 | [0162-find-peak-element](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/0162-find-peak-element) |
 | [0222-count-complete-tree-nodes](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/0222-count-complete-tree-nodes) |
 | [0268-missing-number](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/0278-first-bad-version) |
 | [0287-find-the-duplicate-number](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/0287-find-the-duplicate-number) |
 | [0540-single-element-in-a-sorted-array](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/0704-binary-search) |
@@ -600,4 +601,8 @@
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/1791-find-center-of-star-graph) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/ashutoshvyas2504/DSA-Learning/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
